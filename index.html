@@ -55,7 +55,7 @@ button.alt{background:#fff;color:var(--deep);box-shadow:0 5px 0 #e9c1c7}
 .meter{width:200px;height:10px;border-radius:9px;background:#fff;overflow:hidden}.meter i{display:block;height:100%;width:0;background:var(--rose);transition:width .1s}
 #tapblow{visibility:hidden}
 
-.cover{width:min(86vw,360px);border-radius:16px;border:8px solid #fff;box-shadow:0 12px 30px #a0556433}
+.cover{max-height:42vh;width:auto;max-width:86vw;border-radius:16px;border:8px solid #fff;box-shadow:0 12px 30px #a0556433}
 .panel{background:var(--card);border:2px solid #f0c9cf;border-radius:18px;padding:16px 18px;font-size:1.08rem;box-shadow:0 8px 24px #a0556422}
 .row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 .balloon{position:fixed;bottom:-90px;font-size:3rem;pointer-events:none;animation:up linear forwards;z-index:5}
@@ -481,11 +481,11 @@ $('save').onclick=async()=>{
   c.fillStyle='#7a3f4a';c.font="96px 'Dancing Script',cursive";c.fillText('Happy Birthday',540,220);
   c.font="700 130px 'Baloo 2',sans-serif";c.fillText(C.nickname+'!',540,350);
   const img=await loadImg('photos/cover.jpg');
-  if(img){const w=900,h=Math.min(560,w*img.height/img.width);c.save();c.translate(540,670);c.rotate(-.02);c.fillStyle='#fff';c.shadowColor='#a0556466';c.shadowBlur=40;c.fillRect(-w/2-20,-h/2-20,w+40,h+40);c.shadowBlur=0;
-    const r=Math.max(w/img.width,h/img.height);c.beginPath();c.rect(-w/2,-h/2,w,h);c.clip();c.drawImage(img,-img.width*r/2,-img.height*r/2,img.width*r,img.height*r);c.restore()}
-  c.fillStyle='#d9a441';c.font="700 150px 'Baloo 2',sans-serif";c.fillText(String(C.age),540,1110);
+  if(img){const sc=Math.min(900/img.width,600/img.height),w=img.width*sc,h=img.height*sc;c.save();c.translate(540,690);c.rotate(-.02);c.fillStyle='#fff';c.shadowColor='#a0556466';c.shadowBlur=40;c.fillRect(-w/2-20,-h/2-20,w+40,h+40);c.shadowBlur=0;
+    c.drawImage(img,-w/2,-h/2,w,h);c.restore()}
+  c.fillStyle='#d9a441';c.font="700 150px 'Baloo 2',sans-serif";c.fillText(String(C.age),540,1140);
   c.fillStyle='#7a3f4a';c.font="54px 'Dancing Script',cursive";
-  const y=wrap(c,C.message,540,1200,860,56);
+  const y=wrap(c,C.message,540,1230,860,56);
   c.font="52px 'Dancing Script',cursive";c.fillText('— '+(C.from||'With all my love')+' ❤️',540,y+85);
   c.font='28px sans-serif';c.globalAlpha=.6;c.fillText(C.date||'',540,1665);c.globalAlpha=1;
   cvs.toBlob(async b=>{

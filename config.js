@@ -9,9 +9,9 @@ window.CARD = {
 
   // ---- QUIZ: EDIT THESE so every answer is true for you two. "answer" is the position of the right option, starting at 0.
   quiz: [
-    { q: "When did I say I love you for the first time?", options: ["March 21", "March 16", "March 02", "March 23"], answer: 4 },
-    { q: "When we first met to talk at the beach, was I wearing glasses?", options: ["No, You wasn't wearing them at all", "Yes, the whole time", "You started with them on, then took them off", "Can't Remember"], answer: 2 },
-    { q: "What is the one thing about you that attracts me to you the most—every single day, all the time?", options: ["Your smile", "Your Hair", "Kumarii", "All the above and more"], answer: 4, yes: "Obviously! But KUMARI mmmm " },
+    { q: "When did I say I love you for the first time?", options: ["March 21", "March 16", "March 02", "March 23"], answer: 3 },
+    { q: "When we first met to talk at the beach, was I wearing glasses?", options: ["No, you weren't wearing them at all", "Yes, the whole time", "You started with them on, then took them off", "Can't remember"], answer: 2 },
+    { q: "What is the one thing about you that attracts me to you the most, every single day, all the time?", options: ["Your smile", "Your hair", "Kumarii", "All of the above and more"], answer: 3, yes: "Obviously! But KUMARI mmmm " },
     { q: "How old are you turning today?", options: ["24", "25", "26", "27"], answer: 2 },
     { q: "How much do I love you?", options: ["A lot", "More than words can say", "To the moon and back", "All of the above"], answer: 3, yes: "Correct. Always all of the above ❤️", no: "Wrong! The answer is all of the above ❤️" }
   ],
