@@ -3,6 +3,24 @@ window.CARD = {
   name: "Madu",
   nickname: "Manika",
   age: 26,
+  unlockAt: "2026-12-16T00:00:00+05:30",   // the card stays locked until this moment (Sri Lanka time)
+  date: "16 December 2026",
+  from: "Your Madu",                         // sign-off on the saved card: change to your name
+
+  // ---- QUIZ: EDIT THESE so every answer is true for you two. "answer" is the position of the right option, starting at 0.
+  quiz: [
+    { q: "Which university did we study at?", options: ["Colombo", "Kelaniya", "Moratuwa", "Peradeniya"], answer: 1 },
+    { q: "What colour was the big teddy bear in our cafe photo?", options: ["Brown", "Pink", "Red", "White"], answer: 2 },
+    { q: "Who has the longer hair?", options: ["Me", "You, by a mile", "Same length", "The teddy bear"], answer: 1, yes: "Obviously! Beautiful hair 😍" },
+    { q: "How old are you turning today?", options: ["24", "25", "26", "27"], answer: 2 },
+    { q: "How much do I love you?", options: ["A lot", "More than words can say", "To the moon and back", "All of the above"], answer: 3, yes: "Correct. Always all of the above ❤️", no: "Wrong! The answer is all of the above ❤️" }
+  ],
+  quizResults: [
+    "Not perfect, but I love you anyway. More memories to make! 💖",
+    "So close! You know me well. 💞",
+    "Perfect score! You know us better than anyone. 🏆"
+  ],
+
   music: "music.mp3", // replace this file to use your own song
 
   message: "Happy 26th, my Manika! You make ordinary days feel special just by being in them. I hope this year gives you as much joy as you give me. I love you more than words can say. ❤️",
